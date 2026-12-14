@@ -1,0 +1,31 @@
+<section id="codes" hidden>
+<style>
+#codes{border-top:1px solid var(--line);margin-top:24px}
+#codes button{border:1px solid var(--accent);color:var(--accent);font-weight:600;border-radius:10px;padding:8px 14px}
+#codes button:disabled{opacity:.52;cursor:default}
+#codes button:active{background:#e1efe8}
+#codes p{margin:8px 0 12px}
+#codes summary{cursor:pointer;color:var(--accent);min-height:46px;padding:10px 0;font-weight:600}
+#codes details p{white-space:pre-wrap}
+#codes output{display:block;overflow-wrap:anywhere;color:var(--accent);margin-top:9px;font-size:14px}
+#codes output.bad{color:var(--warn)}
+#code{font:600 20px monospace;letter-spacing:4px}
+#codes .row{justify-content:flex-start;flex-wrap:wrap;margin-bottom:16px}
+#codes .row button{min-width:64px}
+</style>
+<h2>离线短信</h2>
+<p id="target"></p>
+<p>启用后，当前联系人的完整号码会从 XIAO 复制到白板并在断电后保留。只有在小屏预览后长按蓝键 2 秒才会发短信，可能产生短信费。</p>
+<button type="button" id="bind">启用离线短信</button>
+<output id="bound" role="status"></output>
+<h2>私人暗号</h2>
+<p>短按是点，长按是划。每组暗号对应一句话，对所有联系人生效。保存会替换同一组暗号的旧内容。</p>
+<details><summary>查看出厂暗号</summary><p>@@DEFAULTS@@</p></details>
+<form id="phrase" autocomplete="off">
+<label>暗号 · 最多 5 拍<input id="code" readonly placeholder="用下方按钮输入"></label>
+<div class="row"><button type="button" id="dot">点 ·</button><button type="button" id="dash">划 —</button><button type="button" id="undo">撤销</button></div>
+<label>短信内容 · 最多 16 字<input id="words" maxlength="16" required placeholder="比如，我到家了，放心吧"></label>
+<button id="rule">保存暗号到白板</button>
+<output id="saved" role="status"></output>
+</form>
+</section>

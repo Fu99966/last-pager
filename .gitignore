@@ -1,0 +1,17 @@
+.DS_Store
+.venv/
+.work/
+*.log
+*.bin
+*.hex
+*.elf
+*.onnx
+*.wav
+*.pyc
+.env*
+*.sqlite*
+node_modules/
+__pycache__/
+.pytest_cache/
+data/
+output/
